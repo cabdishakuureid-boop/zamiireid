@@ -1,0 +1,9 @@
+{
+  "name": "ZAMIIR EID Digital World",
+  "short_name": "ZAMIIR EID",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#101827",
+  "description": "ZAMIIR EID digital business app"
+}
